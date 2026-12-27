@@ -77,7 +77,7 @@ The product aims to bring workflows such as resident communication, financial ma
 
 **Focus:** Python · Django · Django REST Framework · PostgreSQL · React
 
-### 3. LifeMeet Bot
+### 3. LifeMate Bot
 **Telegram Bot & Automation**
 
 A personal software project focused on bot development and useful automated workflows.
@@ -118,7 +118,7 @@ Backend Systems · API Design · SaaS Products · Automation · VoIP & WebRTC ·
 
 - **Navatel:** پروژه یکپارچه در حوزه VoIP، وب‌هوک، WebRTC، سافت‌فون و یکپارچه‌سازی هوش مصنوعی.
 - **Boomyar | بوم‌یار:** پلتفرم در حال توسعه برای مدیریت ساختمان‌های مسکونی.
-- **LifeMeet Bot:** پروژه توسعه ربات تلگرام و اتوماسیون.
+- **LifeMate Bot:** پروژه توسعه ربات تلگرام و اتوماسیون.
 
 هدف من یادگیری مستمر، حل مسائل واقعی و ساخت نرم‌افزارهایی است که کاربرد مشخصی دارند.
 
