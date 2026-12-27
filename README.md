@@ -213,3 +213,6 @@ Currently exploring monitoring, observability, and infrastructure visibility wit
 <sub>Designed in the dark. Built for the real world.</sub>
 
 </div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pouyakhalili81/pouyakhalili81/output/github-snake.svg" alt="Contribution Snake" />
+</p>
