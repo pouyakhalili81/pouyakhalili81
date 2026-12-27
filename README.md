@@ -82,7 +82,7 @@ The product aims to bring workflows such as resident communication, financial ma
 
 A personal software project focused on bot development and useful automated workflows.
 
-[TODO: Add the public repository URL when available.]
+[View repository](https://github.com/pouyakhalili81/lifemate_bot)
 
 ## Current Focus
 
